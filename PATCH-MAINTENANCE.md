@@ -4,8 +4,8 @@ This fork tracks `decolua/9router` and carries one local compatibility patch for
 
 ## Current upstream baseline
 
-- Version: `0.5.123`
-- Commit: `5ae63d22847e07042e235b40e1d926b65e509013`
+- Version: `0.5.128`
+- Commit: `1f3117cd4102fa576654301a7d7f7b207361492b`
 - Branch: `decolua/9router:master`
 - Fork: `https://github.com/keyseekers/9router`
 
