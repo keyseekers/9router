@@ -1,7 +1,7 @@
 {
   "repository": "decolua/9router",
   "branch": "master",
-  "version": "0.6.1",
-  "commit": "17427458f52a7b5271416c09ddf4ea30308cf5ae",
-  "checked_at": "2026-12-11"
+  "version": "0.6.3",
+  "commit": "44e0aa4ffabc1ea8665b12a5de2a5bfb127a9cfd",
+  "checked_at": "2026-12-17"
 }
